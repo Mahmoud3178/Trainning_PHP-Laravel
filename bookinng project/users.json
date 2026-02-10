@@ -1,0 +1,26 @@
+[
+    {
+        "id": "68e22dcfac1ac",
+        "name": "mahmoud ahmed ",
+        "email": "home@lmf.com",
+        "password": "$2y$10$bPCka4gUIklU6VJNBa2Pou3ojrIv1z\/prWVDsa8pL9k95KKHhmwUS",
+        "Address": "",
+        "role": "Client"
+    },
+    {
+        "id": "68e236289009c",
+        "name": "mohamed",
+        "email": "mohamed@test.com",
+        "password": "$2y$10$iYK2IFnrlzSLhe53Y24.nONfH\/RprHD07V2NcMlwBp.sM7SWQ0Y1q",
+        "Address": "",
+        "role": "Client"
+    },
+    {
+        "id": "68e23f2c75949",
+        "name": "joo",
+        "email": "joo@test.com",
+        "password": "$2y$10$1LCVmIGbU.jFUUhqbJPJ8uMcLFGhdgM8YoFd3axbAeIejVo.ygfhC",
+        "Address": "",
+        "role": "Client"
+    }
+]

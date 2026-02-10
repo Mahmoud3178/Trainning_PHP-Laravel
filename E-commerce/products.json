@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "description": "High-quality Bluetooth headphones with noise cancellation and 20-hour battery life.",
+    "price": 850,
+    "image": "images/headphone.jpg",
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "description": "Waterproof smart watch with heart rate monitor and step counter.",
+    "price": 1200,
+    "image": "images/watch.jpeg",
+    "category": "Electronics"
+  },
+  {
+    "id": 3,
+    "name": "Men's T-Shirt",
+    "description": "Cotton round-neck t-shirt available in multiple colors and sizes.",
+    "price": 250,
+    "image": "images/t-shirt.jpg",
+    "category": "Clothing"
+  },
+  {
+    "id": 4,
+    "name": "Running Shoes",
+    "description": "Comfortable and lightweight shoes perfect for daily wear or workouts.",
+    "price": 650,
+    "image": "images/shose.jpeg",
+    "category": "Footwear"
+  },
+  {
+    "id": 5,
+    "name": "Laptop Backpack",
+    "description": "Stylish and durable backpack with laptop compartment and multiple pockets.",
+    "price": 400,
+    "image": "images/bag.jpeg",
+    "category": "Accessories"
+  }
+]

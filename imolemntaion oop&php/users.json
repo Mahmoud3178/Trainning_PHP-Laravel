@@ -1,0 +1,121 @@
+[
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$64PtVXRbFRJHVyVFYigZB.sEA4wMCrbowT93pF.EBkTkFSItYQjti",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$tfn4K11B7\/Yktlb3WdTyrOjlV57SgM56I\/gQ4Alw4owrwp3GHkHLC",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Joo",
+        "email": "Joo@test.com",
+        "password": "$2y$10$QBXAxnL13dbtfj1eQxN7rO6QWyFdJANpz\/4PZuy91TgivHrHtkpzO",
+        "role": "Provider",
+        "serviceType": "sebak"
+    },
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$rfUq.65fq0\/fuxoiXqB9aeOW8.SlOzvTOZbReHUOn0oddwRKW0yxy",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Joo",
+        "email": "Joo@test.com",
+        "password": "$2y$10$Df7AmacFN9RxZ.BUah.F1.beil688VEeozChgYdMX7gcKwhbWEtWW",
+        "role": "Provider",
+        "serviceType": "sebak"
+    },
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$Y.FGouY8sMxicGCowkAhTe9RvMriGuIhiH.AgrVXhgFpbsJQUi19m",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Joo",
+        "email": "Joo@test.com",
+        "password": "$2y$10$HkfeQPy6FMBLdErjGU.3wesCFsUTrURLBmx744Y.v54w0DPucm4RS",
+        "role": "Provider",
+        "serviceType": "sebak"
+    },
+    {
+        "name": "gdjlj",
+        "email": "mahmoud@gmail.com",
+        "password": "$2y$10$GR1jQ\/cICeNSyU0U.pHaBOC\/TzYAucCjqvo.zoqRlU2rxDAQzozou",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$3rU65oOnADY3af.dwiZQfOY1EkyY2H6f0i47wOSU7Bf7ZPIqJ6jWy",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Joo",
+        "email": "Joo@test.com",
+        "password": "$2y$10$PLCnu7\/8IMGANr60aDQCkesMgM0Ge3yyx7HllUdmjiRQT.4dIcplC",
+        "role": "Provider",
+        "serviceType": "sebak"
+    },
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$quNMtykippgN7pQSuOkE\/.qlPfTdTC2DHjB5fjNUoS5XHDSLiEE1C",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Joo",
+        "email": "Joo@test.com",
+        "password": "$2y$10$jrfDb6qv1bwvwdZbA7iDre9rM4DMCx3ZRz\/W7keTJYpfNXfXSc5s.",
+        "role": "Provider",
+        "serviceType": "sebak"
+    },
+    {
+        "name": "Mahmoud",
+        "email": "Mahmoud@test.com",
+        "password": "$2y$10$HIYKxC6yiHb.XhKowm\/ZGO3qS9D0ANCHIaswqn5JmpMU6J\/BX99Vi",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "Joo",
+        "email": "Joo@test.com",
+        "password": "$2y$10$\/ZzNRKtYPUjc\/8S4axERYeWFGl0jatJpeOHX7n\/HGxYwipvnMnOKq",
+        "role": "Provider",
+        "serviceType": "sebak"
+    },
+    {
+        "name": "mahmoud",
+        "email": "mahmoud@gmail.com",
+        "password": "$2y$10$CVmJx0OCG.rCkKLfKKk1teSpsAV.Bgx8fcRbt8PYBfG32Q2JT1U6S",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "mahmoud",
+        "email": "mahmoud@gmail.com",
+        "password": "$2y$10$hW3bov4KFk2K8am7.qwOZOg89Hp8tmnTcv41Th4iJQY14rUEuErrK",
+        "role": "Client",
+        "address": "15street"
+    },
+    {
+        "name": "mahmoud ahmed ",
+        "email": "home@lmf.com",
+        "password": "$2y$10$yxBXo85IR1EZ6u4H9mdYO.BlrBzDblNYqSoSesyCd7ZZs\/jeq1Hda",
+        "role": "Provider",
+        "serviceType": "sas"
+    }
+]

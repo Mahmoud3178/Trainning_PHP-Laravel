@@ -1,0 +1,18 @@
+[
+    {
+        "id": "68ea85a4223d4",
+        "name": "mahmoud",
+        "email": "mahmoud@test.com",
+        "password": "$2y$10$7osOOOyCe.f2sBp3DVWGMubfGowSJgbHif3tA767OjtEtTzHdntWa",
+        "address": "",
+        "role": "Client"
+    },
+    {
+        "id": "68ea869b2b155",
+        "name": "joo",
+        "email": "joo@test.com",
+        "password": "$2y$10$brJL3O7\/qJQtKPrh1mpl5eRimncpHCA0bLOlMS48aR\/wSfJ9TwkF6",
+        "address": "",
+        "role": "Client"
+    }
+]

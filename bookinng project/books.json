@@ -1,0 +1,20 @@
+[
+  {
+    "id": "book_1",
+    "title": "PHP for Beginners",
+    "author": "John Doe",
+    "price": 120
+  },
+  {
+    "id": "book_2",
+    "title": "Mastering OOP in PHP",
+    "author": "Jane Smith",
+    "price": 150
+  },
+  {
+    "id": "book_3",
+    "title": "JSON and APIs Explained",
+    "author": "Ahmed Ali",
+    "price": 100
+  }
+]

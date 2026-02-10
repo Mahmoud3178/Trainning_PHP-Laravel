@@ -1,0 +1,28 @@
+[
+    {
+        "productId": "1",
+        "quantity": 1,
+        "name": "Wireless Headphones",
+        "price": 850,
+        "description": "High-quality Bluetooth headphones with noise cancellation and 20-hour battery life.",
+        "image": "images\/headphone.jpg",
+        "user": {
+            "id": "68ea869b2b155",
+            "name": "joo",
+            "email": "joo@test.com"
+        }
+    },
+    {
+        "productId": "4",
+        "quantity": 1,
+        "name": "Running Shoes",
+        "price": 650,
+        "description": "Comfortable and lightweight shoes perfect for daily wear or workouts.",
+        "image": "images\/shose.jpeg",
+        "user": {
+            "id": "68ea869b2b155",
+            "name": "joo",
+            "email": "joo@test.com"
+        }
+    }
+]
